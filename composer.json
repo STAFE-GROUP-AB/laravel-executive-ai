@@ -12,7 +12,7 @@
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
         "livewire/livewire": "^3.6",
-        "web-auth/webauthn-lib": "5.3.9"
+        "web-auth/webauthn-lib": "5.3.19"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
